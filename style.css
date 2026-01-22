@@ -1,0 +1,27 @@
+body {
+    min-height: 3000px;
+}
+
+.jumbotron{
+    padding-top: 6rem ;
+    background-color: #ffc0cb;
+}
+
+#about {
+    padding-top: 2rem 1rem;
+    background-color: #db7093;
+}
+
+#projects {
+    padding-top: 2rem 1rem;
+    background-color: #ffc0cb;
+}
+
+#contact {
+    padding-top: 2rem 1rem;
+    background-color: #db7093;
+}
+
+section{
+    padding-top: 5rem;
+}
